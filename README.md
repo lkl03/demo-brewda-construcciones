@@ -1,2 +1,7 @@
-# demo-brewda-construcciones
-Demo web para Brewda Construcciones — diseñada por eterlab.
+# Brewda Construcciones
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
